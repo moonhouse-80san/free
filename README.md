@@ -26,7 +26,7 @@
 | `Setup_OZ_Viewer_R.exe` | 17.8 MB | OZ Viewer 이미지 뷰어 설치 파일 |
 | `Speccy.zip` | 6.0 MB | Speccy — PC 사양·온도 확인 도구 |
 | `VideoAutoClick-Setup-2.0.exe` | 75.5 MB | 문하우스 VideoAutoClick 2.0 설치 파일 |
-| `VideoAutoClick-Setup-3.0.exe` | 75.5 MB | 문하우스 VideoAutoClick 최신 설치 파일 — 코드 V3.0.1, 2026-12-05 빌드 (AI 문제 풀기 방식 개선, 화면 정지 자동 중지) |
+| `VideoAutoClick-Setup-3.0.exe` | 75.5 MB | 문하우스 VideoAutoClick 3.0 설치 파일 (2026-12-05 다시 빌드 · V3.0 코드) |
 | `VideoAutoClick-포터블.zip` | 67.8 MB | VideoAutoClick 2.0 포터블(설치 없이 실행) |
 | `emoticon2.zip` | 35.0 MB | 이모티콘 모음 |
 | `epp550_3581_64bit.exe` | 2.5 MB | 설치 파일 (파일명 참조) |
@@ -42,6 +42,6 @@
 - 실행 파일을 내려받아 설치할 때는 **Windows SmartScreen·백신 경고**가 뜰 수 있습니다. 출처가 확실한 파일인지 확인한 뒤 실행하세요.
 - `DisableWindowsDefender.exe` 처럼 보안 기능을 끄는 도구는 PC를 위험하게 만들 수 있습니다. 꼭 필요할 때만, 쓰고 나면 다시 켜 두세요.
 - 동영상 파일은 개인 촬영본입니다. 주소를 아는 사람은 누구나 내려받을 수 있으니 공개되면 안 되는 영상은 올리지 마세요.
-- VideoAutoClick의 소스와 설치본은 별도 저장소 `moonhouse-80san/video_autoclick-installer`에도 있습니다. (최신판은 [V3.0.1 릴리스](https://github.com/moonhouse-80san/video_autoclick-installer/releases/tag/V3.0.1) 참고)
-- 2026-12-05에 `VideoAutoClick-Setup-3.0.1.exe`를 정리하고, 같은 날 새로 빌드한 설치 파일을 `VideoAutoClick-Setup-3.0.exe` 이름으로 올렸습니다. 파일 이름은 3.0이지만 코드는 V3.0.1입니다.
+- VideoAutoClick의 소스는 별도 저장소 `moonhouse-80san/video_autoclick-installer`에 있습니다. (최신 소스 릴리스는 [V3.0.1 릴리스](https://github.com/moonhouse-80san/video_autoclick-installer/releases/tag/V3.0.1) 참고)
+- 2026-12-05에 `VideoAutoClick-Setup-3.0.1.exe`를 정리하고 3.0 설치 파일을 다시 빌드해 올렸습니다. 이 파일은 V3.0 코드 빌드이며, V3.0.1 변경 사항이 들어간 설치 파일은 아직 없습니다.
 - 원본 게시물과 설명은 문하우스 사이트의 **Data > 유틸리티** 게시판에서 확인하세요. https://moonhouse.co.kr
